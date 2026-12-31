@@ -2,4 +2,4 @@
 
 Combines a title, episode details and playback progress with matching artwork when available.
 
-Last updated in edition 1.
+Last updated in edition 2.
