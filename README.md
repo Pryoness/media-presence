@@ -2,9 +2,9 @@
 
 A collection of viewing cards that pair movie and episode details with artwork.
 
-## Edition 4
+## Edition 5
 
-Now playing cards · Shared activity display
+Now playing cards
 
 ## Features
 

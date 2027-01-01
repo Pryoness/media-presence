@@ -1,5 +1,11 @@
 # Editions
 
+## Media Presence · Edition 5
+
+Updated features
+
+- **Now playing cards** — Combines a title, episode details and playback progress with matching artwork when available.
+
 ## Media Presence · Edition 4
 
 Updated features
